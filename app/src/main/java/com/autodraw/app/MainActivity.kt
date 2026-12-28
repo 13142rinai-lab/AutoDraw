@@ -1,4 +1,3 @@
-
 package com.autodraw.app
 
 import android.app.Activity
@@ -7,6 +6,7 @@ import android.net.Uri
 import android.os.Bundle
 import android.provider.Settings
 import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import android.graphics.ImageDecoder
 import android.os.Build
 import android.view.Gravity

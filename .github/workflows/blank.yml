@@ -14,7 +14,10 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      # 关键步骤：生成 Gradle Wrapper 文件
+      # 新增：安装 Android SDK
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Generate Gradle Wrapper
         run: gradle wrapper --gradle-version 8.9
 
